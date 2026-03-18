@@ -1,0 +1,25 @@
+<div class="product-container">
+  <div class="product-card">
+
+    <img src="{{products.image}}" class="product-img" alt="product image">
+
+    <div class="product-info">
+      <h2 class="product-title">{{products.title}}</h2>
+
+      <p class="product-category">{{products.category}}</p>
+
+      <p class="product-desc">
+        {{products.description}}
+      </p>
+
+      <div class="product-details">
+        <p><strong>Price:</strong> ₹{{products.price}}</p>
+        <p><strong>Rating:</strong> ⭐ {{products.rating.rate}}</p>
+        <p><strong>Reviews:</strong> {{products.rating.count}}</p>
+      </div>
+
+      <button class="cart-btn">🛒 Add to Cart</button>
+    </div>
+
+  </div>
+</div>
